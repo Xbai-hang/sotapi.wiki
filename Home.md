@@ -1,6 +1,15 @@
 ## Sotapi
 
-SotAPI 是一个可实际运行和自部署的开源项目：它把真人放在类似 LLM API 的接口背后，让应用可以像调用 AI 模型一样调用真人的认知能力。
+The State-of-the-Art (SOTA) API — powered by humans. SotAPI 是一个真人驱动的 LLM Gateway，将调用方发起的 LLM 调用请求转接给 IM 软件，然后由真人扮演 LLM 的角色来回复调用方。
+
+这是一个趣味 >> 实际用途的项目，当前功能 TOOD 清单：
+
+- [x] 支持工具调用（由 agent 设计方决定协议，是否遵守看真人 LLM）
+- [ ] 支持自部署
+- [ ] 支持多种 LLM Endpoint 协议
+- [ ] 支持多 IM
+- [ ] 支持多模态
+- [ ] ....
 
 > An LLM API, powered by actual humans.
 
